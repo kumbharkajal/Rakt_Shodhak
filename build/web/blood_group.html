@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Blood Group</title>
+
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  		
+  		<style type="text/css">
+  				body {
+		        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		        background-color: #f2f2f2;
+		    }
+
+		    .jumbotron {
+		        background-color: #58C4E7;
+		        color: white;
+		        text-align: center;
+		        padding: 15px;
+		        margin-bottom: 0;
+		    }
+
+		    /*.well{
+				font-size: 20px;
+				background-color: #58C4E7;
+			}
+
+			.well:hover{
+				background-color: #;
+				color: white;
+				cursor: pointer;
+			}*/
+
+			 .well{
+				font-size: 20px;
+				background-color: #58C4E7;
+			}
+
+			.well:hover{
+				background-color: black;
+				color: white;
+				cursor: pointer;
+			}
+
+			a{
+				text-decoration: none;
+				color: #000123;
+			}
+
+			a:hover{
+				text-decoration: none;
+				color: white;
+			}
+
+
+
+		    #tagline {
+		        margin-top: -10px;
+		        font-style: italic;
+		    }
+
+
+		   /*  a{
+		    	padding: 7px 10px;
+		    	background-color: white;
+		    	color: black;
+		    	text-decoration: none;
+		    	display: block;
+		    	border-radius: 15px;
+		    	text-decoration: none;
+		    }
+
+		    a:hover{
+		    	background-color: #56B8FF;
+		    	color: black;
+		    	border-radius: 15px;
+		    	text-decoration: none;
+		    }*/
+
+		    ul.navbar {
+		        background-color: white;
+		        list-style-type: none;
+		        margin: 0;
+		        padding: 0;
+		        overflow: hidden;
+		        border-radius: 15px;
+		        text-decoration: none;
+		    }
+
+		    li.navitem {
+		        float: right;
+		        text-decoration: none;
+		        display: block;
+		        color: black;
+		        text-align: center;
+		        padding: 28px 40px;
+		    }
+
+		    li.navitem a:hover {
+		        color: black;
+		        background-color: #58C4E7;
+		        border-radius: 5px;
+		        text-decoration: none;
+		        padding: 14px 20px;
+		    }
+
+		    .container {
+		        background-color: #f9f9f9;
+		        border-radius: 5px;
+		        padding: 30px;
+		        margin-bottom: 20px;
+		        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		    }
+
+		    .home{
+		    	background-color: white;
+		    	color: black
+		    }
+
+		    .btn{
+				background-color: #56B8FF;
+			}
+
+			.search_btn{
+				color: white;
+			}
+
+  		</style>
+                <script>
+                    function validate()
+                    {
+                        if(document.f1.blood_group.value=="")
+				{
+					alert("Please select blood group ");
+					return false;
+				}
+                                
+                        if(document.f1.email.value=="")
+				{
+					alert("Please enter email ");
+                                        document.f1.email.focus();
+					return false;
+				}
+                    }
+                </script>
+</head>
+<body>
+
+		<div class="container-fluid home">
+ 			<ul class="navbar">
+			    <!--<li class="navitem"><a href="view_profile.jsp">Profile</a></li>-->
+			    <li class="navitem"><a href="homepage.jsp">Contact Us</a></li>
+			    <li class="navitem"><a href="homepage.jsp">About Us</a></li>
+			    <li class="navitem"><a href="homepage.jsp">Home</a></li>
+                            <li class="navitem"><a href="signin.html">Sign In</a></li>
+                            <li class="navitem"><a href="index.html">Log In</a></li>
+			</ul>
+ 		</div>
+
+ 		<div class="jumbotron">
+		    <h2><img src="logo of project.png" width="100px"><font color="black">RAKT</font>SHODHAK</h2>
+		    <p id="tagline"></p>
+		</div>
+
+		<br><br>
+	
+			<div class="container text-center" id="home_id">
+			<div class="row">
+				<div class="col-sm-3">
+					<a href="blood_bank.html">
+						<div class="well">
+							Blood Bank
+						</div>
+					</a>
+				</div>
+
+				<div class="col-sm-3">
+					<a href="blood_group.html">
+						<div class="well">
+							Blood Group
+						</div>
+					</a>
+				</div>
+
+				<div class="col-sm-3">
+					<a href="registered_donors.jsp">
+						<div class="well">
+							Donors
+						</div>
+					</a>
+				</div>
+
+				<div class="col-sm-3">
+					<a href="thalassemia.html">
+						<div class="well">
+							Know about Thalassemia
+						</div>
+					</a>
+				</div>
+
+			</div>
+                    <form action="Display_blood_group.jsp" method="post" name="f1">
+			
+			<h3 class="text-center">Blood Group</h3>
+
+			<div class="text-center" style="width: 15%">
+                            <div class="form-group">
+				<input type="email" name="email" placeholder="Email" class="form-control">
+                 
+                                <select name="blood_group" class="form-control">
+					<option value="" disabled selected>---Select Blood Group---</option>
+					<option value="A+">A+</option>
+					<option value="B+">B+</option>
+					<option value="AB+">AB+</option>
+					<option value="A-">A-</option>
+					<option value="B-">B-</option>
+					<option value="AB-">AB-</option>
+					<option value="O+">O+</option>
+					<option value="O-">O-</option>
+					<option value="Bombay Blood Group">Bombay Blood Group</option>
+				</select>	
+                            </div>
+                                <button class="btn btn-primary search_btn" type="submit" onclick="return validate()">
+                                    <span class="glyphicon glyphicon-search"></span> Search
+				</button>
+                        </div>
+                    </form>
+                            
+                            <br>
+		
+			<table class="table table-bordered">
+				<tr bgcolor="#58C4E7">
+					<th>Blood Bank</th>
+                                        <th>Blood Group</th>
+					<th>Whole Blood</th>
+					<th>Platlet</th>
+					<th>Plasma</th>
+					<th>Red Blood Cells</th>
+					<!-- <th>Platlets Additive Solutions</th>
+					<th>Platlet Rich PLasma</th>
+					<th>Platlet Concentrate</th>
+					<th>Plasma</th>
+					<th>Packed Red Blood Cells</th>
+					<th>Leukoreduced Red Blood Cells</th>
+					<th>Irradiated Red Blood Cells</th>
+					<th>Fresh Frozen Plasma</th>
+					<th>Cryopreipitate</th>
+					<th>Cryo Poor Plasma</th> -->
+					<th>Location</th>
+				</tr>
+			</table>
+		</div>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<html>
+<head>
+	<title></title>
+
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+  		<style type="text/css">
+  			.container{
+  				background-color: white;
+  			}
+/*  			.formdiv{
+  				width: 50%;
+  				padding: 10px;
+  				background-color: rgba(0,0,0,0.2);
+  				box-shadow: rgb(0,0,5);
+  			}*/
+
+  			.inputcls{
+  				border:none;
+  				border-bottom: 2px solid black;
+  				text-decoration: none;
+                                width: 100%;
+                                padding: 20px;
+  			}
+
+                    body {
+		        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		        background-color: white;
+		    }
+
+		    .jumbotron {
+		        background-color: #58C4E7;
+		        color: white;
+		        text-align: center;
+		        padding: 15px;
+		        margin-bottom: 0;
+		    }
+                    
+                    #loginform{
+			width: 100%;
+			padding: 10px;
+			margin-top: 6%;
+                        border-radius: 40px;
+			
+		}
+
+                    .buttonclass{
+			background-color: limegreen;
+			color: white;
+			border: none;
+			width: 100%;
+			padding: 4px 30px;
+			border-radius: 5px;
+		}
+		.buttonclass:hover{
+			background-color: gold;
+			cursor: pointer;
+			color: #000123;
+		}
+
+  		</style>
+
+  		<script type="text/javascript">
+  			function validation()
+  			{
+  				if(document.f1.uname.value=="")
+				{
+					alert("Please enter name ");
+					document.f1.uname.focus();
+					return false;
+				}
+
+                                if(document.f1.pass.value=="")
+				{
+					alert("Please enter password ");
+					document.f1.pass.focus();
+					return false;
+				}
+  			}
+  		</script>
+
+</head>
+<body>
+    
+ 		<div class="jumbotron">
+		    <h2><img src="logo of project.png" width="100px"><font color="black">RAKT</font>SHODHAK</h2>
+		    <p id="tagline"></p>
+		</div>
+
+<div class="container">
+    <div class="row">
+	<div class="form formdiv col-sm-6">
+            
+            <div id="loginform">
+               
+		<form name="f1" method="post" action="login_auth.jsp">
+                    
+			<table cellpadding="5" align="center">
+				<tr>
+					<th>
+                                            <h3 align="center">Login</h3>
+					</th>
+				</tr>
+
+				<tr>
+					<td><input type="text" name="uname" class="inputclass" placeholder="Username"></td>
+				</tr>
+
+				<tr>
+					<td><input type="password" name="pass" class="inputclass" placeholder="Password"></td>
+				<tr>
+					<td><input type="submit" class="buttonclass" value="Login" onclick="return validation()"></td>
+				</tr>
+
+                                <tr>
+                                    <td>
+                                <center><a href="signin.html">Not a member?</a></center>
+                                    </td>
+                                </tr>
+			</table>
+		</form>
+            </div>
+        </div>
+                <div class="col-sm-6">
+                    <img src="login.jpeg" width="80%">
+                </div>
+	</div>
+</div>
+
+</body>
+</html>

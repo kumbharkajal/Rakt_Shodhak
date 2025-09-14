@@ -1,0 +1,183 @@
+<html>
+<head>
+	<title>Admin HashBoard</title>
+
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+  		<style type="text/css">
+  		body {
+		        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		        background-color: #f2f2f2;
+		    }
+
+		    .jumbotron {
+		        background-color: #58C4E7;
+		        color: white;
+		        text-align: center;
+		        padding: 15px;
+		        margin-bottom: 0;
+		    }
+
+		    #tagline {
+		        margin-top: -10px;
+		        font-style: italic;
+		    }
+
+		    .well{
+				font-size: 20px;
+				background-color: #58C4E7;
+			}
+
+			.well:hover{
+				background-color: black;
+				color: white;
+				cursor: pointer;
+			}
+
+			a{
+				text-decoration: none;
+				color: #000123;
+			}
+
+			a:hover{
+				text-decoration: none;
+				color: white;
+			}
+
+
+		    ul.navbar {
+		        background-color: white;
+		        list-style-type: none;
+		        margin: 0;
+		        padding: 0;
+		        overflow: hidden;
+		        border-radius: 15px;
+		        text-decoration: none;
+		    }
+
+		    li.navitem {
+		        float: right;
+		        text-decoration: none;
+		    }
+
+		    li.navitem {
+		        display: block;
+		        color: black;
+		        text-align: center;
+		        padding: 14px 20px;
+		        text-decoration: none;
+		    }
+
+		    li.navitem a:hover {
+		        color: black;
+		        border-radius: 5px;
+		        text-decoration: none;
+		    }
+
+		    .container {
+		        background-color: #f9f9f9;
+		        border-radius: 5px;
+		        padding: 30px;
+		        margin-bottom: 20px;
+		        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		    }
+
+		    .home{
+		    	background-color: white;
+		    	color: black
+		    }
+  		</style>
+</head>
+<body>
+
+	<div class="container-fluid home">
+ 			<ul class="navbar">
+			    <li class="navitem"><a href="homepage.jsp">Contact Us</a></li>
+			    <li class="navitem"><a href="homepage.jsp">About Us</a></li>
+			    <li class="navitem"><a href="homepage.jsp">Home</a></li>
+			</ul>
+ 		</div>
+
+ 		<div class="jumbotron">
+		    <h2><img src="logo of project.png" width="100px"><font color="black">RAKT</font>SHODHAK</h2>
+		    <p id="tagline"></p>
+		</div>
+
+		<br><br>
+
+		<h3 class="text-center">Admin Dashboard</h3>
+
+		<div class="container-fluid text-center" id="home_id">
+			<div class="row">
+				<div class="col-sm-4">
+                                    <a href="add_blood_bank.html">
+						<div class="well">
+							Add Blood Bank
+						</div>
+					</a>
+				</div>
+                         
+                                 <div class="col-sm-4">
+					<a href="add_blood_group.html">
+						<div class="well">
+							Add Blood Group
+						</div>
+					</a>
+                                 </div>
+                            
+				<div class="col-sm-4">
+					<a href="view_blood_bank.jsp">
+						<div class="well">
+                                                    View Blood Bank
+                                                </div>
+					</a>
+				</div>
+                        </div>
+                    <div class="row">
+                                <div class="col-sm-4">
+					<a href="view_blood_group.jsp">
+						<div class="well">
+                                                    View Blood Group
+                                                </div>
+					</a>
+				</div>
+
+				<div class="col-sm-4">
+					<a href="view_users.jsp">
+						<div class="well">
+							View Users
+						</div>
+					</a>
+				</div>
+                            
+                                <div class="col-sm-4">
+					<a href="view_donors.jsp">
+						<div class="well">
+                                                    View Donors
+                                                </div>
+					</a>
+				</div>
+
+				<div class="col-sm-4">
+					<a href="view_blood_bank_request.jsp">
+						<div class="well">
+							Requested blood bank
+						</div>
+					</a>
+				</div>
+                        
+                                <div class="col-sm-4">
+					<a href="view_blood_group_request.jsp">
+						<div class="well">
+							Requested blood group
+						</div>
+					</a>
+				</div>
+			</div>
+			
+		</div>
+
+</body>
+</html>
